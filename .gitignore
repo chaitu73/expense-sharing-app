@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+server/expense_app.db
+server/expense_app.db-journal
+client/dist
+.env
